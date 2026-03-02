@@ -5,3 +5,17 @@ margin: auto;
 background-color: white;
 border: 1px solid black;
 }
+#hw6-details {
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+#hw6-details h1 {
+    color: #333;
+}
+
+#hw6-details p {
+    line-height: 1.6;
+}
